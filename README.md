@@ -1,12 +1,40 @@
-# React + Vite
+# 🔐 React Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern, and secure password generator built using **React** and **Tailwind CSS**. Easily generate strong passwords with custom options including length, numbers, and special characters.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔢 **Custom Length**: Supports password length from 0 to 30.
+- 🔡 **Character Options**:
+  - Include **numbers**
+  - Include **special characters**
+- 📋 **Copy to Clipboard**: One-click copy function for quick use.
+- 🎨 **Tailwind CSS**: Fully styled using Tailwind utility classes.
+- ⚡ **Instant Password Generation**: Real-time generation as options change.
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧪 Tech Stack
+
+- **React.js**
+- **Tailwind CSS**
+- **Vercel** for deployment
+
+---
+
+## 🖥️ Live Demo
+
+Visit:  
+🔗 [https://password-generator-xi-two-65.vercel.app/](https://password-generator-xi-two-65.vercel.app/)
+
+---
+
+## 🛠️ Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/kaushik-ladumor/password-generator.git
+cd password-generator
